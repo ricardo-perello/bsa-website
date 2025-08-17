@@ -5,85 +5,40 @@ import Image from "next/image"
 import { StartupType } from "@/types"
 import { ExternalLink } from "lucide-react"
 
-interface ContinuousDriftSliderProps {
-  content: StartupType[]
-  baseSpeed?: number
-  maxSpeed?: number
-  acceleration?: number
-}
-
-export default function ContinuousDriftSlider({ 
-  content, 
-  baseSpeed = 0.8,
-  maxSpeed = 4,
-  acceleration = 0.05
-}: ContinuousDriftSliderProps) {
+export default function ContinuousDriftSlider({ content }: { content: StartupType[] }) {
   const [scrollDirection, setScrollDirection] = useState<'right' | 'left'>('right')
-  const [currentSpeed, setCurrentSpeed] = useState(baseSpeed)
   const containerRef = useRef<HTMLDivElement>(null)
-  const animationRef = useRef<number | undefined>(undefined)
   const lastScrollY = useRef(0)
-  const lastScrollTime = useRef<number>(Date.now())
   const scrollTimeout = useRef<NodeJS.Timeout | undefined>(undefined)
 
   useEffect(() => {
     const handleWheel = (e: WheelEvent) => {
-      const currentTime = Date.now()
-      const timeDiff = currentTime - lastScrollTime.current
+      // Simple scroll direction detection
+      const currentScrollY = window.scrollY
+      const scrollDelta = currentScrollY - lastScrollY.current
       
-      if (timeDiff > 0) {
-        // Check for horizontal scroll (deltaX) first, then vertical scroll (deltaY)
-        let scrollVelocity = 0
-        
-        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
-          // Horizontal scroll detected
-          scrollVelocity = e.deltaX / timeDiff
-        } else {
-          // Vertical scroll detected
-          const currentScrollY = window.scrollY
-          scrollVelocity = (currentScrollY - lastScrollY.current) / timeDiff
-          lastScrollY.current = currentScrollY
-        }
-        
-        // Determine direction based on scroll velocity
-        if (Math.abs(scrollVelocity) > 0.01) {
-          const newDirection = scrollVelocity > 0 ? 'right' : 'left'
-          setScrollDirection(newDirection)
-        }
-        
-        // Calculate speed based on scroll velocity magnitude
-        const speedMultiplier = Math.min(Math.abs(scrollVelocity) * 50, maxSpeed)
-        const targetSpeed = baseSpeed + speedMultiplier
-        
-        setCurrentSpeed(prev => {
-          // Smooth acceleration towards target speed
-          const diff = targetSpeed - prev
-          return prev + (diff * acceleration)
-        })
+      if (Math.abs(scrollDelta) > 5) { // Threshold to avoid tiny movements
+        const newDirection = scrollDelta > 0 ? 'left' : 'right' // Swapped: scroll up = right, scroll down = left
+        setScrollDirection(newDirection)
+        lastScrollY.current = currentScrollY
       }
-      
-      lastScrollTime.current = currentTime
       
       // Clear existing timeout
       if (scrollTimeout.current) {
         clearTimeout(scrollTimeout.current)
       }
       
-      // Set timeout to detect when scrolling stops
+      // Reset to default direction after scrolling stops
       scrollTimeout.current = setTimeout(() => {
-        // Gradually return to base speed when not scrolling
-        setCurrentSpeed(prev => {
-          const diff = baseSpeed - prev
-          return prev + (diff * 0.02) // Slower deceleration
-        })
-      }, 150) // Wait 150ms after last scroll event
+        setScrollDirection('right')
+      }, 500)
     }
 
     const animate = () => {
       const container = containerRef.current
       if (container) {
         const direction = scrollDirection === 'right' ? 1 : -1
-        const scrollAmount = currentSpeed * direction
+        const scrollAmount = 0.8 * direction // Fixed, simple speed
         
         container.scrollLeft += scrollAmount
         
@@ -96,22 +51,20 @@ export default function ContinuousDriftSlider({
         }
       }
       
-      animationRef.current = requestAnimationFrame(animate)
+      requestAnimationFrame(animate)
     }
 
     window.addEventListener('wheel', handleWheel, { passive: true })
-    animationRef.current = requestAnimationFrame(animate)
+    const animationId = requestAnimationFrame(animate)
 
     return () => {
       window.removeEventListener('wheel', handleWheel)
-      if (animationRef.current) {
-        cancelAnimationFrame(animationRef.current)
-      }
+      cancelAnimationFrame(animationId)
       if (scrollTimeout.current) {
         clearTimeout(scrollTimeout.current)
       }
     }
-  }, [scrollDirection, currentSpeed, baseSpeed, maxSpeed, acceleration])
+  }, [scrollDirection])
 
   return (
     <div className="relative">
