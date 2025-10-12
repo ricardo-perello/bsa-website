@@ -154,15 +154,15 @@ export default function Home() {
             {/* Stats */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-8 mt-8 md:mt-16">
               <div className="glass rounded-xl p-4 md:p-6 border border-[#6366f1]/20">
-                <div className="text-2xl md:text-3xl font-bold gradient-text mb-1 md:mb-2">500+</div>
+                <div className="text-2xl md:text-3xl font-bold gradient-text mb-1 md:mb-2">35+</div>
                 <div className="text-sm md:text-base text-gray-300">Active Members</div>
               </div>
               <div className="glass rounded-xl p-4 md:p-6 border border-[#6366f1]/20">
-                <div className="text-2xl md:text-3xl font-bold gradient-text mb-1 md:mb-2">50+</div>
+                <div className="text-2xl md:text-3xl font-bold gradient-text mb-1 md:mb-2">10+</div>
                 <div className="text-sm md:text-base text-gray-300">Events Hosted</div>
               </div>
               <div className="glass rounded-xl p-4 md:p-6 border border-[#6366f1]/20">
-                <div className="text-2xl md:text-3xl font-bold gradient-text mb-1 md:mb-2">20+</div>
+                <div className="text-2xl md:text-3xl font-bold gradient-text mb-1 md:mb-2">10+</div>
                 <div className="text-sm md:text-base text-gray-300">Startups Launched</div>
               </div>
             </div>

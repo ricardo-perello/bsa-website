@@ -286,12 +286,12 @@ export default function BSAHeroLogoParticles() {
   }, [isMobile])
 
   return (
-    <div className="relative w-full min-h-[90vh] md:h-[80vh] flex flex-col items-center justify-center bg-gradient-to-br from-[#0a0a0a] via-[#1a1a1a] to-[#0a0a0a] overflow-hidden pt-20 md:pt-16 pb-12">
+    <div className="relative w-full min-h-[90vh] md:min-h-[85vh] flex flex-col items-center justify-center bg-gradient-to-br from-[#0a0a0a] via-[#1a1a1a] to-[#0a0a0a] overflow-hidden pt-20 md:pt-16 pb-12">
       {/* Canvas only on desktop */}
       {!isMobile && (
         <canvas
           ref={canvasRef}
-          className="w-full h-[90vh] absolute top-[-5vh] left-0 touch-none"
+          className="w-full h-full absolute inset-0 touch-none"
           aria-label="Interactive particle effect with BSA logo"
         />
       )}
@@ -346,15 +346,15 @@ export default function BSAHeroLogoParticles() {
             {/* Stats */}
             <div className="flex flex-wrap justify-center lg:justify-start gap-6 sm:gap-8 mt-12">
               <div className="text-center lg:text-left">
-                <div className="text-2xl md:text-3xl font-bold gradient-text">500+</div>
+                <div className="text-2xl md:text-3xl font-bold gradient-text">35+</div>
                 <div className="text-gray-400 text-sm">Active Members</div>
               </div>
               <div className="text-center lg:text-left">
-                <div className="text-2xl md:text-3xl font-bold gradient-text">50+</div>
+                <div className="text-2xl md:text-3xl font-bold gradient-text">10+</div>
                 <div className="text-gray-400 text-sm">Events Hosted</div>
               </div>
               <div className="text-center lg:text-left">
-                <div className="text-2xl md:text-3xl font-bold gradient-text">20+</div>
+                <div className="text-2xl md:text-3xl font-bold gradient-text">10+</div>
                 <div className="text-gray-400 text-sm">Startups Launched</div>
               </div>
             </div>

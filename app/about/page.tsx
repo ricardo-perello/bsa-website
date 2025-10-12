@@ -152,19 +152,19 @@ export default function AboutPage() {
             <div className="space-y-6 md:space-y-8">
               {[
                 {
-                  year: "2023",
+                  year: "2018",
                   title: "Foundation",
                   description: "The BSA was founded by a group of EPFL students passionate about blockchain technology and its potential to transform various industries."
                 },
                 {
-                  year: "2024", 
-                  title: "Growth",
-                  description: "We expanded our activities, hosting our first major hackathon and establishing partnerships with industry leaders and academic institutions."
+                  year: "2020-2023", 
+                  title: "Building the Community",
+                  description: "We grew our community through regular workshops, educational events, and collaborations with blockchain projects. Building a strong foundation of passionate students and establishing BSA as the premier blockchain organization at EPFL."
                 },
                 {
-                  year: "2025",
-                  title: "Innovation", 
-                  description: "Today, we continue to grow our community and impact, supporting students in their blockchain journey and contributing to the broader ecosystem."
+                  year: "2024-2025",
+                  title: "Major Expansion", 
+                  description: "Hosting large-scale hackathons like the SUI Hackathon and Privacy & Verifiability Hackathon, organizing major conferences with 300+ attendees, and establishing partnerships with leading industry players including Mina, Hedera, Sui Foundation, and Aleph Zero."
                 }
               ].map((milestone, idx) => (
                 <div key={idx} className="scroll-trigger flex items-start gap-4 md:gap-6" style={{ animationDelay: `${0.2 + idx * 0.1}s` }}>
