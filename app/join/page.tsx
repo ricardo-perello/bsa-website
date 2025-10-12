@@ -220,34 +220,34 @@ export default function JoinPage() {
       <section className="py-12 md:py-16 bg-gradient-to-b from-[#0a0a0a]/50 to-transparent">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#6366f1]/10 border border-[#6366f1]/20 rounded-full text-sm text-[#6366f1] mb-6">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#6366f1]/10 border border-[#6366f1]/20 rounded-full text-sm text-[#6366f1] mb-4 md:mb-6">
               <UserPlus size={16} />
               <span>Join Us</span>
             </div>
-            <h1 className="text-4xl md:text-6xl font-bold mb-8 text-white">
+            <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 lg:mb-8 text-white leading-tight">
               Join the BSA
               <span className="gradient-text block">Community</span>
             </h1>
-            <p className="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
+            <p className="text-lg md:text-xl lg:text-2xl text-gray-300 mb-6 md:mb-8 leading-relaxed">
               Become part of EPFL's premier blockchain community. Connect, learn, and build the future with us.
             </p>
             
             {/* Benefits Cards */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-              <div className="glass rounded-2xl p-6 border border-[#6366f1]/20 hover-lift">
-                <Code className="w-8 h-8 text-[#6366f1] mx-auto mb-3" />
-                <h3 className="text-lg font-semibold mb-2 text-white">Hands-on Learning</h3>
-                <p className="text-gray-300">Access to workshops, hackathons, and real-world projects</p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 mb-8 md:mb-12">
+              <div className="glass rounded-2xl p-4 md:p-6 border border-[#6366f1]/20">
+                <Code className="w-7 h-7 md:w-8 md:h-8 text-[#6366f1] mx-auto mb-2 md:mb-3" />
+                <h3 className="text-base md:text-lg font-semibold mb-1 md:mb-2 text-white">Hands-on Learning</h3>
+                <p className="text-sm md:text-base text-gray-300">Access to workshops, hackathons, and real-world projects</p>
               </div>
-              <div className="glass rounded-2xl p-6 border border-[#6366f1]/20 hover-lift">
-                <Users className="w-8 h-8 text-[#6366f1] mx-auto mb-3" />
-                <h3 className="text-lg font-semibold mb-2 text-white">Network & Connect</h3>
-                <p className="text-gray-300">Meet industry professionals and like-minded students</p>
+              <div className="glass rounded-2xl p-4 md:p-6 border border-[#6366f1]/20">
+                <Users className="w-7 h-7 md:w-8 md:h-8 text-[#6366f1] mx-auto mb-2 md:mb-3" />
+                <h3 className="text-base md:text-lg font-semibold mb-1 md:mb-2 text-white">Network & Connect</h3>
+                <p className="text-sm md:text-base text-gray-300">Meet industry professionals and like-minded students</p>
               </div>
-              <div className="glass rounded-2xl p-6 border border-[#6366f1]/20 hover-lift">
-                <BookOpen className="w-8 h-8 text-[#6366f1] mx-auto mb-3" />
-                <h3 className="text-lg font-semibold mb-2 text-white">Stay Updated</h3>
-                <p className="text-gray-300">Get the latest insights and opportunities in blockchain</p>
+              <div className="glass rounded-2xl p-4 md:p-6 border border-[#6366f1]/20">
+                <BookOpen className="w-7 h-7 md:w-8 md:h-8 text-[#6366f1] mx-auto mb-2 md:mb-3" />
+                <h3 className="text-base md:text-lg font-semibold mb-1 md:mb-2 text-white">Stay Updated</h3>
+                <p className="text-sm md:text-base text-gray-300">Get the latest insights and opportunities in blockchain</p>
               </div>
             </div>
           </div>

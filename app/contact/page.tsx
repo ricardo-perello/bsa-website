@@ -157,15 +157,15 @@ export default function ContactPage() {
       <section className="py-12 md:py-16 bg-gradient-to-b from-[#0a0a0a]/50 to-transparent">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="scroll-trigger inline-flex items-center gap-2 px-4 py-2 bg-[#6366f1]/10 border border-[#6366f1]/20 rounded-full text-sm text-[#6366f1] mb-6">
+            <div className="scroll-trigger inline-flex items-center gap-2 px-4 py-2 bg-[#6366f1]/10 border border-[#6366f1]/20 rounded-full text-sm text-[#6366f1] mb-4 md:mb-6">
               <Mail size={16} />
               <span>Contact</span>
             </div>
-            <h1 className="scroll-trigger text-4xl md:text-6xl font-bold mb-8 text-white">
+            <h1 className="scroll-trigger text-3xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 lg:mb-8 text-white leading-tight">
               Get in
               <span className="gradient-text block">Touch</span>
             </h1>
-            <p className="scroll-trigger text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
+            <p className="scroll-trigger text-lg md:text-xl lg:text-2xl text-gray-300 mb-6 md:mb-8 leading-relaxed">
               Have questions? Want to collaborate? We'd love to hear from you
             </p>
           </div>
@@ -176,10 +176,10 @@ export default function ContactPage() {
       <section className="py-12 md:py-16 bg-gradient-to-b from-transparent to-[#0a0a0a]/50">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-4xl mx-auto">
-            <div className="grid lg:grid-cols-2 gap-12">
+            <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
               {/* Contact Form */}
               <div>
-                <h2 className="text-3xl font-bold mb-8 text-white">Send us a message</h2>
+                <h2 className="text-2xl md:text-3xl font-bold mb-6 md:mb-8 text-white">Send us a message</h2>
                 <form onSubmit={handleSubmit} className="space-y-6" suppressHydrationWarning>
                   <div className="grid md:grid-cols-2 gap-6">
                     <div>
@@ -274,9 +274,9 @@ export default function ContactPage() {
               </div>
               
               {/* Contact Info */}
-              <div className="scroll-trigger space-y-8">
+              <div className="scroll-trigger space-y-6 md:space-y-8">
                 <div>
-                  <h3 className="text-2xl font-bold mb-6 text-white">Get in touch</h3>
+                  <h3 className="text-xl md:text-2xl font-bold mb-4 md:mb-6 text-white">Get in touch</h3>
                   <p className="text-gray-300 leading-relaxed mb-6">
                     Have questions about our events, want to collaborate, or just want to say hello? 
                     We'd love to hear from you. Reach out and we'll get back to you as soon as possible.

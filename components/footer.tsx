@@ -3,20 +3,20 @@ import { Mail, MapPin, Phone } from "lucide-react"
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-t from-[#0a0a0a] to-[#1a1a1a] text-white py-16 md:py-20 border-t border-[#6366f1]/20">
+    <footer className="bg-gradient-to-t from-[#0a0a0a] to-[#1a1a1a] text-white py-12 md:py-16 lg:py-20 border-t border-[#6366f1]/20">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
-          <div className="lg:col-span-1">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10 lg:gap-12">
+          <div className="sm:col-span-2 lg:col-span-1">
             <div className="mb-6">
-              <h3 className="text-2xl font-bold mb-2">
+              <h3 className="text-xl md:text-2xl font-bold mb-2 md:mb-3">
                 <span className="gradient-text">BSA</span>
                 <span className="text-white"> EPFL</span>
               </h3>
-              <p className="text-gray-400 leading-relaxed">
+              <p className="text-sm md:text-base text-gray-400 leading-relaxed">
                 Empowering the next generation of blockchain innovators through education, collaboration, and hands-on experience.
               </p>
             </div>
-            <div className="flex space-x-4">
+            <div className="flex space-x-3 md:space-x-4">
               <a
                 href="https://twitter.com"
                 target="_blank"
@@ -58,34 +58,34 @@ export default function Footer() {
           </div>
           
           <div>
-            <h3 className="text-lg font-semibold mb-6 text-white">Quick Links</h3>
-            <ul className="space-y-3">
+            <h3 className="text-base md:text-lg font-semibold mb-4 md:mb-6 text-white">Quick Links</h3>
+            <ul className="space-y-2 md:space-y-3">
               <li>
-                <Link href="/about" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
+                <Link href="/about" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
                   <span className="w-1 h-1 bg-[#6366f1] rounded-full group-hover:scale-150 transition-transform"></span>
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/events" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
+                <Link href="/events" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
                   <span className="w-1 h-1 bg-[#6366f1] rounded-full group-hover:scale-150 transition-transform"></span>
                   Events
                 </Link>
               </li>
               <li>
-                <Link href="/articles" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
+                <Link href="/articles" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
                   <span className="w-1 h-1 bg-[#6366f1] rounded-full group-hover:scale-150 transition-transform"></span>
                   Articles
                 </Link>
               </li>
               <li>
-                <Link href="/startups" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
+                <Link href="/startups" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
                   <span className="w-1 h-1 bg-[#6366f1] rounded-full group-hover:scale-150 transition-transform"></span>
                   Startups
                 </Link>
               </li>
               <li>
-                <Link href="/team" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
+                <Link href="/team" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
                   <span className="w-1 h-1 bg-[#6366f1] rounded-full group-hover:scale-150 transition-transform"></span>
                   Team
                 </Link>
@@ -94,28 +94,28 @@ export default function Footer() {
           </div>
           
           <div>
-            <h3 className="text-lg font-semibold mb-6 text-white">Resources</h3>
-            <ul className="space-y-3">
+            <h3 className="text-base md:text-lg font-semibold mb-4 md:mb-6 text-white">Resources</h3>
+            <ul className="space-y-2 md:space-y-3">
               <li>
-                <Link href="#" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
+                <Link href="#" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
                   <span className="w-1 h-1 bg-[#6366f1] rounded-full group-hover:scale-150 transition-transform"></span>
                   Blockchain Basics
                 </Link>
               </li>
               <li>
-                <Link href="#" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
+                <Link href="#" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
                   <span className="w-1 h-1 bg-[#6366f1] rounded-full group-hover:scale-150 transition-transform"></span>
                   Developer Resources
                 </Link>
               </li>
               <li>
-                <Link href="#" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
+                <Link href="#" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
                   <span className="w-1 h-1 bg-[#6366f1] rounded-full group-hover:scale-150 transition-transform"></span>
                   Research Papers
                 </Link>
               </li>
               <li>
-                <Link href="#" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
+                <Link href="#" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200 flex items-center gap-2 group">
                   <span className="w-1 h-1 bg-[#6366f1] rounded-full group-hover:scale-150 transition-transform"></span>
                   Crypto News
                 </Link>
@@ -124,18 +124,18 @@ export default function Footer() {
           </div>
           
           <div>
-            <h3 className="text-lg font-semibold mb-6 text-white">Contact</h3>
-            <div className="space-y-4">
-              <div className="flex items-start gap-3">
-                <MapPin size={20} className="text-[#6366f1] mt-0.5" />
-                <div className="text-gray-400">
+            <h3 className="text-base md:text-lg font-semibold mb-4 md:mb-6 text-white">Contact</h3>
+            <div className="space-y-3 md:space-y-4">
+              <div className="flex items-start gap-2 md:gap-3">
+                <MapPin size={18} className="md:w-5 md:h-5 text-[#6366f1] mt-0.5 flex-shrink-0" />
+                <div className="text-sm md:text-base text-gray-400">
                   <p>EPFL Innovation Park</p>
                   <p>Lausanne, Switzerland</p>
                 </div>
               </div>
-              <div className="flex items-center gap-3">
-                <Mail size={20} className="text-[#6366f1]" />
-                <a href="mailto:info@bsa-epfl.ch" className="text-gray-400 hover:text-white transition-colors duration-200">
+              <div className="flex items-center gap-2 md:gap-3">
+                <Mail size={18} className="md:w-5 md:h-5 text-[#6366f1] flex-shrink-0" />
+                <a href="mailto:info@bsa-epfl.ch" className="text-sm md:text-base text-gray-400 hover:text-white transition-colors duration-200">
                   info@bsa-epfl.ch
                 </a>
               </div>
@@ -143,8 +143,8 @@ export default function Footer() {
           </div>
         </div>
         
-        <div className="border-t border-[#6366f1]/20 mt-12 pt-8 text-center">
-          <p className="text-gray-400">
+        <div className="border-t border-[#6366f1]/20 mt-8 md:mt-12 pt-6 md:pt-8 text-center">
+          <p className="text-xs md:text-sm text-gray-400">
             © {new Date().getFullYear()} Blockchain Student Association. All rights reserved.
           </p>
         </div>
